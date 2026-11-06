@@ -1,0 +1,25 @@
+.venv/ 
+__pycache__/ 
+*.py[cod] 
+.ipynb_checkpoints/ 
+.pytest_cache/ 
+.env 
+*.log 
+  
+# No versionar el corpus original ni ficheros intermedios voluminosos 
+data/raw/* 
+data/interim/* 
+data/processed/* 
+!data/raw/.gitkeep 
+!data/interim/.gitkeep 
+!data/processed/.gitkeep 
+  
+# Modelos y caches 
+models/ 
+*.joblib 
+*.pkl 
+.cache/ 
+  
+# Archivos del sistema 
+.DS_Store 
+Thumbs.db
