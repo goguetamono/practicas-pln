@@ -1,0 +1,31 @@
+id_publicacion,categoria,valoracion,comentario
+1841158443681317172,con_url,Correcta,"URL enmascarada como <url>, emojis como <emoji>, hashtags conservados."
+1859869483424415949,con_url,Correcta,"Emoji compuesto detectado correctamente, URL enmascarada."
+1782176535970975910,con_url,Correcta,"Mención enmascarada, URL enmascarada, texto legible."
+1792521066629173545,con_url,Correcta,"URL y mención enmascaradas, hashtags conservados."
+1849085869921099912,con_url,Correcta,Múltiples menciones y URLs enmascaradas correctamente.
+1829286672162525661,con_hashtag,Correcta,"Hashtag conservado, mención y URL enmascaradas."
+1750540126449508511,con_hashtag,Correcta,"Múltiples hashtags conservados, URL enmascarada."
+1763296892392214803,con_hashtag,Correcta,"Hashtags conservados, mención y URL enmascaradas."
+1751169330845213172,con_hashtag,Correcta,"Hashtag #GNAO1 conservado, emojis y mención enmascarados."
+1749780054475710613,con_hashtag,Correcta,"Múltiples emojis y hashtags conservados, URLs enmascaradas."
+1862399477572603942,con_mencion,Correcta,Menciones enmascaradas correctamente.
+1747375865934016862,con_mencion,Correcta,"Mención, URL y hashtags procesados correctamente."
+1864045881135157740,con_mencion,Correcta,"Mención enmascarada, emojis enmascarados."
+1747686983772615099,con_mencion,Correcta,"Mención enmascarada, texto conservado."
+1813664556054724849,con_mencion,Correcta,"Múltiples menciones enmascaradas, hashtag conservado, URL enmascarada."
+1870067310314049558,con_emoji,Correcta,"Emojis enmascarados, hashtags conservados, URL enmascarada."
+1841549158701842898,con_emoji,Correcta,Emojis enmascarados correctamente.
+1856301006184677472,con_emoji,Correcta,"Emoji enmascarado, mención y URLs enmascaradas."
+1863929198500315342,con_emoji,Correcta,"Múltiples emojis enmascarados, URL enmascarada, hashtag conservado."
+1783494772507783513,con_emoji,Correcta,"Emojis enmascarados, menciones y URL enmascaradas, hashtag conservado."
+1747996547957060048,sin_elementos,Correcta,"Entidades HTML convertidas correctamente (&lt; → <, &gt; → >)."
+1847193722800283796,sin_elementos,Correcta,Texto conservado sin cambios (solo normalización de espacios).
+1785441066914566253,sin_elementos,Correcta,"Texto conservado, saltos de línea normalizados."
+1791024858689647100,sin_elementos,Correcta,"Texto conservado, minúsculas aplicadas en clásico."
+1767991398236578072,sin_elementos,Correcta,"Texto conservado, siglas (AECC, SIMA, CMV, GNAO1, DMD) convertidas a minúsculas en clásico."
+1824413034325926009,caracteres_raros,Correcta,"Hashtags conservados, menciones enmascaradas."
+1839026671531290625,caracteres_raros,Correcta,"Emojis enmascarados, hashtags conservados."
+1745023098158539075,caracteres_raros,Correcta,"Emoji enmascarado, URL enmascarada."
+1789443323624575424,caracteres_raros,Correcta,"Hashtags conservados, URL enmascarada."
+1791536713602351243,caracteres_raros,Correcta,"URLs enmascaradas, emoji enmascarado."
