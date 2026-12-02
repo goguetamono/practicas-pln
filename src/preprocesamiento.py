@@ -7,6 +7,8 @@ import html
 import unicodedata
 import emoji
 import pandas as pd
+import spacy
+from nltk.corpus import stopwords
 
 # Regex
 RE_ESPACIOS = re.compile(r"\s+")
@@ -185,3 +187,86 @@ def preparar_texto_clasico(texto):
     texto = normalizar_espacios(texto)
     
     return texto
+
+#Funciones implementadas de la practica 3
+
+nlp = spacy.load("es_core_news_sm")
+
+NEGACIONES_ES = {
+    "no", "nunca", "jamás", "jamas", "tampoco",
+    "nada", "ningún", "ninguna", "ninguno", "ni",
+}
+
+_stop_nltk = set(stopwords.words("spanish"))
+STOPWORDS_SIN_NEGACIONES = _stop_nltk - NEGACIONES_ES
+
+_URL_RE     = re.compile(r"https?://\S+|www\.\S+")
+_MENTION_RE = re.compile(r"@\w+")
+_HASHTAG_RE = re.compile(r"#\w+")
+
+
+def tokenizar_con_spacy(
+    texto,
+    usar_lemas=True,
+    minusculas=True,
+    eliminar_puntuacion=True,
+    eliminar_espacios=True,
+    eliminar_stopwords=False,
+    usar_is_stop=True,
+    lista_stopwords=None,
+    preservar_negaciones=True,
+    eliminar_numeros=False,
+    conservar_marcadores=True,
+    marcar_urls=True,
+    marcar_menciones=True,
+    marcar_hashtags=True,
+):
+    """Tokeniza `texto` con spaCy de forma configurable. Ver docstring en notebook."""
+    if texto is None:
+        return []
+    if isinstance(texto, float) and pd.isna(texto):
+        return []
+    if not isinstance(texto, str):
+        return []
+    if not texto.strip():
+        return []
+
+    t = texto
+    if marcar_urls:
+        t = _URL_RE.sub(" urlmark ", t)
+    if marcar_menciones:
+        t = _MENTION_RE.sub(" mentionmark ", t)
+    if marcar_hashtags:
+        t = _HASHTAG_RE.sub(" hashtagmark ", t)
+
+    salida = []
+    for tok in nlp(t):
+        if eliminar_espacios and tok.is_space:
+            continue
+        if eliminar_puntuacion and tok.is_punct:
+            continue
+        if eliminar_numeros and tok.like_num:
+            continue
+
+        if tok.text in {"urlmark", "mentionmark", "hashtagmark"}:
+            if not conservar_marcadores:
+                continue
+
+        if eliminar_stopwords:
+            es_negacion = tok.text.lower() in NEGACIONES_ES
+            if preservar_negaciones and es_negacion:
+                pass
+            elif usar_is_stop and tok.is_stop:
+                continue
+            elif not usar_is_stop:
+                lista = lista_stopwords if lista_stopwords is not None \
+                        else STOPWORDS_SIN_NEGACIONES
+                if tok.text.lower() in lista:
+                    continue
+
+        valor = tok.lemma_ if usar_lemas else tok.text
+        if minusculas:
+            valor = valor.casefold()
+        if valor.strip():
+            salida.append(valor)
+    return salida

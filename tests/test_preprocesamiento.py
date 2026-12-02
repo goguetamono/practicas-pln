@@ -21,6 +21,7 @@ from preprocesamiento import (
     enmascarar_elementos,
     eliminar_elementos,
     limitar_repeticiones,
+    tokenizar_con_spacy,
 )
 
 
@@ -193,3 +194,164 @@ def test_valor_ausente():
     """Un valor ausente debe devolver pd.NA en ambas versiones."""
     assert pd.isna(preparar_texto_normalizado(pd.NA))
     assert pd.isna(preparar_texto_clasico(pd.NA))
+
+# TESTS AGREGADOS DE LA PRACTICA 3
+
+# --- Valores ausentes (mismo contrato que las funciones de P1/P2) ---
+@pytest.mark.parametrize("valor", [None, float("nan"), "", "    ", 42, [1, 2]])
+def test_tokenizar_valores_ausentes_devuelven_lista_vacia(valor):
+    """Cualquier valor ausente o no-string debe devolver lista vacía."""
+    assert tokenizar_con_spacy(valor) == []
+
+
+# --- Negaciones preservadas por defecto ---
+@pytest.mark.parametrize("neg", ["no", "nunca", "jamás", "jamas", "tampoco"])
+def test_tokenizar_preserva_negaciones_con_stopwords(neg):
+    """Con eliminar_stopwords=True las negaciones se conservan por defecto."""
+    toks = tokenizar_con_spacy(
+        f"{neg} participa",
+        eliminar_stopwords=True,
+        preservar_negaciones=True,
+    )
+    assert neg in toks
+
+
+def test_tokenizar_elimina_negaciones_si_se_desactiva():
+    """Con preservar_negaciones=False la negación desaparece con stopwords."""
+    toks = tokenizar_con_spacy(
+        "No participa",
+        eliminar_stopwords=True,
+        preservar_negaciones=False,
+        usar_is_stop=True,
+    )
+    assert "no" not in toks
+
+
+# --- Hashtags / URLs / menciones como marcadores ---
+def test_tokenizar_hashtag_como_marcador():
+    toks = tokenizar_con_spacy("#EnfermedadesRaras", marcar_hashtags=True)
+    assert "hashtagmark" in toks
+
+
+def test_tokenizar_hashtag_sin_conservar_marcador():
+    toks = tokenizar_con_spacy(
+        "#EnfermedadesRaras",
+        marcar_hashtags=True,
+        conservar_marcadores=False,
+    )
+    assert "hashtagmark" not in toks
+
+
+def test_tokenizar_url_como_marcador():
+    toks = tokenizar_con_spacy("Ver https://ejemplo.org", marcar_urls=True)
+    assert "urlmark" in toks
+
+
+def test_tokenizar_mencion_como_marcador():
+    toks = tokenizar_con_spacy("Hola @usuario", marcar_menciones=True)
+    assert "mentionmark" in toks
+
+
+# --- Números: no se eliminan por defecto ---
+def test_tokenizar_conserva_numeros_por_defecto():
+    toks = tokenizar_con_spacy("Hay 25 casos y 3 asociaciones")
+    assert "25" in toks
+    assert "3" in toks
+
+
+def test_tokenizar_elimina_numeros_si_se_pide():
+    toks = tokenizar_con_spacy(
+        "Hay 25 casos y 3 asociaciones",
+        eliminar_numeros=True,
+    )
+    assert "25" not in toks
+    assert "3" not in toks
+
+
+# --- Minúsculas / lemas / tokens originales ---
+def test_tokenizar_minusculas_activas():
+    toks = tokenizar_con_spacy("HOLA MUNDO", usar_lemas=False, minusculas=True)
+    assert "hola" in toks
+    assert "HOLA" not in toks
+
+
+def test_tokenizar_minusculas_desactivadas():
+    toks = tokenizar_con_spacy("HOLA", usar_lemas=False, minusculas=False)
+    assert "HOLA" in toks
+
+
+def test_tokenizar_lemas_activos():
+    toks = tokenizar_con_spacy("participaron", usar_lemas=True)
+    assert "participar" in toks
+
+
+def test_tokenizar_tokens_originales():
+    toks = tokenizar_con_spacy("participaron", usar_lemas=False)
+    assert "participaron" in toks
+
+
+# --- Comparación is_stop (spaCy) vs lista personalizada ---
+def test_tokenizar_is_stop_elimina_articulos():
+    """Con usar_is_stop=True los artículos desaparecen si se piden stopwords."""
+    toks = tokenizar_con_spacy(
+        "el apoyo de la asociación",
+        eliminar_stopwords=True,
+        usar_is_stop=True,
+    )
+    assert "el" not in toks
+    assert "la" not in toks
+    assert "de" not in toks
+
+
+def test_tokenizar_lista_personalizada_elimina_articulos():
+    """Con usar_is_stop=False y la lista por defecto también desaparecen."""
+    toks = tokenizar_con_spacy(
+        "el apoyo de la asociación",
+        eliminar_stopwords=True,
+        usar_is_stop=False,
+    )
+    assert "el" not in toks
+    assert "la" not in toks
+    assert "de" not in toks
+
+
+# --- Puntuación ---
+def test_tokenizar_elimina_puntuacion_por_defecto():
+    toks = tokenizar_con_spacy("¡Hola, mundo!", usar_lemas=False)
+    assert "¡" not in toks
+    assert "," not in toks
+    assert "!" not in toks
+    assert "hola" in toks
+
+
+def test_tokenizar_conserva_puntuacion_si_se_pide():
+    toks = tokenizar_con_spacy(
+        "¡Hola, mundo!",
+        usar_lemas=False,
+        eliminar_puntuacion=False,
+    )
+    assert "¡" in toks or "," in toks
+
+
+# --- Integración: marcadores + stopwords + números a la vez ---
+def test_tokenizar_configuracion_clasificador():
+    """Configuración típica de clasificador: tokens, sin stop, sin números, sin marcadores."""
+    texto = "No participa en la campaña 2026 de #EnfermedadesRaras https://x.com/abc"
+    toks = tokenizar_con_spacy(
+        texto,
+        usar_lemas=False,
+        eliminar_puntuacion=True,
+        eliminar_stopwords=True,
+        preservar_negaciones=True,
+        eliminar_numeros=True,
+        conservar_marcadores=False,
+    )
+    # Señal de negación conservada
+    assert "no" in toks or "No" in toks
+    # Marcadores retirados
+    assert "urlmark" not in toks
+    assert "hashtagmark" not in toks
+    # Números retirados
+    assert "2026" not in toks
+
+
