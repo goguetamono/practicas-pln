@@ -1,0 +1,33 @@
+﻿modelo,semilla,random_seed,n_tokens,diversidad_lexica,repeticion_bigramas
+M1 bigramas MLE,día,42,3,1.0,0.0
+M1 bigramas MLE,día,43,9,0.889,0.0
+M1 bigramas MLE,familias,42,10,0.8,0.0
+M1 bigramas MLE,familias,43,27,0.926,0.0
+M1 bigramas MLE,investigación,42,2,1.0,0.0
+M1 bigramas MLE,investigación,43,9,0.889,0.0
+M1 bigramas MLE,te invitamos,42,16,0.938,0.0
+M1 bigramas MLE,te invitamos,43,27,0.852,0.0
+M3 trigramas MLE,día,42,29,0.897,0.0
+M3 trigramas MLE,día,43,17,0.941,0.0
+M3 trigramas MLE,familias,42,7,1.0,0.0
+M3 trigramas MLE,familias,43,30,0.9,0.034
+M3 trigramas MLE,investigación,42,7,1.0,0.0
+M3 trigramas MLE,investigación,43,25,0.76,0.0
+M3 trigramas MLE,te invitamos,42,28,0.964,0.0
+M3 trigramas MLE,te invitamos,43,11,0.909,0.0
+M4 trigramas Laplace,día,42,27,0.889,0.0
+M4 trigramas Laplace,día,43,29,0.759,0.0
+M4 trigramas Laplace,familias,42,28,0.857,0.0
+M4 trigramas Laplace,familias,43,27,0.963,0.0
+M4 trigramas Laplace,investigación,42,12,0.917,0.0
+M4 trigramas Laplace,investigación,43,24,0.792,0.0
+M4 trigramas Laplace,te invitamos,42,2,1.0,0.0
+M4 trigramas Laplace,te invitamos,43,30,0.9,0.0
+M5 trigramas Lidstone α=0.1,día,42,20,0.95,0.0
+M5 trigramas Lidstone α=0.1,día,43,27,0.926,0.0
+M5 trigramas Lidstone α=0.1,familias,42,8,0.875,0.0
+M5 trigramas Lidstone α=0.1,familias,43,9,1.0,0.0
+M5 trigramas Lidstone α=0.1,investigación,42,8,0.875,0.0
+M5 trigramas Lidstone α=0.1,investigación,43,18,0.833,0.0
+M5 trigramas Lidstone α=0.1,te invitamos,42,24,0.958,0.0
+M5 trigramas Lidstone α=0.1,te invitamos,43,27,0.778,0.0

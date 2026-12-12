@@ -1,0 +1,6 @@
+﻿modelo,n,perplejidad
+M1 bigramas MLE,2,inf
+M2 bigramas Laplace,2,1349.8478957256214
+M3 trigramas MLE,3,inf
+M4 trigramas Laplace,3,1975.5235775100473
+M5 trigramas Lidstone α=0.1,3,941.0109936807648

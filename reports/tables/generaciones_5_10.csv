@@ -1,0 +1,53 @@
+﻿modelo,semilla,random_seed,n_tokens_efectivos,texto
+M1 bigramas MLE,(sin semilla),42,17,"hacer, como conjunto de las preguntas. Fue "" <UNK> <UNK> #HPVívela #DesafíoVivirConHP #HPTuVidaNoSeDetiene #Noviembre #ConcienciaciónHP"
+M1 bigramas MLE,(sin semilla),43,3,#discapacidad. <UNK>
+M1 bigramas MLE,(sin semilla),44,30,"al dia per a difundir! "" #DiaInternacionalDeLaAtaxia #EnfermedadesRaras <UNK> 📍 Plataforma Neurodegeneratives CV o cual a todo lo contamos aquí: 👉 <UNK> DE TODOS! Aún no tiene"
+M1 bigramas MLE,(sin semilla),45,2,Barcelona.
+M1 bigramas MLE,(sin semilla),46,30,"través de la psicología, ha ofrecido una #enfermedadrara #Verano2024 #inclusiónsocial <UNK> muy bien y exclusiva realizada por @_pethema al colectivo, escríbenos a que nace @ctnnb1_espana 🧬 en marcha"
+M3 trigramas MLE,(sin semilla),42,6,familia #Huntington...! #visibilidad #apoyo
+M3 trigramas MLE,(sin semilla),43,2,#enfermedadesraras <UNK>
+M3 trigramas MLE,(sin semilla),44,30,"Una jornada para dar alcance nacional al esfuerzo de nuestras vidas es <UNK> adjunta del Servicio Madrileño de Atención Directa para apoyar y ayudar a tu, perquè totes les"
+M3 trigramas MLE,(sin semilla),45,11,<UNK> <UNK> ( #HLA ) #asociaciónauvea #auvea #frasesauvea #frasesauvea2024 #uveitis <UNK>
+M3 trigramas MLE,(sin semilla),46,30,todo el mundo siga <UNK> » <UNK> el 08/06 con diferentes respuestas ante los regímenes <UNK> en tu agenda 📖 @Servimedia Diálogo sobre el propòsit de vida A qué está
+M4 trigramas Laplace,(sin semilla),42,26,familia #GNAO1. <UNK> <UNK>? 🗳 ️ Is your candidate on the EU’s political agenda. The publications describe a comprehensive European Action 👇 https://t.co/OSuZVsQ0I9
+M4 trigramas Laplace,(sin semilla),43,4,#empleo @Cermi_Estatal @Aecemco <UNK>
+M4 trigramas Laplace,(sin semilla),44,21,"UN DETALLE SOLIDARIO - Pregunta por nuestros ' pequeños piratas ' afectados, el logopeda te lo pierdas! #enfermedadesraras #cdkl5"
+M4 trigramas Laplace,(sin semilla),45,18,<UNK> @SpinalCSFCanada Many thanks for sharing @AutoimmuneList ⬇ ️ Noticia de @isanidad 🔽 <UNK> · · #Hematología #Cáncer
+M4 trigramas Laplace,(sin semilla),46,30,todas las personas que conviven con enfermedades reumáticas! 🙌 Anoche nuestro equipo... ¡Ya tenemos vídeo conmemorativo de <UNK>. Hazte aquí con tu ayuda. ¿Te
+M5 trigramas Lidstone α=0.1,(sin semilla),42,6,familia #Huntington...! #visibilidad #apoyo
+M5 trigramas Lidstone α=0.1,(sin semilla),43,2,#enfermedadesraras <UNK>
+M5 trigramas Lidstone α=0.1,(sin semilla),44,30,"Una jornada para dar alcance nacional al esfuerzo de nuestras vidas es <UNK> adjunta del Servicio Madrileño de Atención Directa para apoyar y ayudar a tu, perquè totes les"
+M5 trigramas Lidstone α=0.1,(sin semilla),45,11,<UNK> <UNK> ( #HLA ) #asociaciónauvea #auvea #frasesauvea #frasesauvea2024 #uveitis <UNK>
+M5 trigramas Lidstone α=0.1,(sin semilla),46,20,"todo el mundo son unas 80. Dos <UNK> con discapacidad visual severa: Jordy, Retiplus y Orcam."
+M1 bigramas MLE,día,42,3,dicen @secardiologia <UNK>
+M1 bigramas MLE,día,43,9,", para combatir esta noticia para la detección <UNK>"
+M1 bigramas MLE,familias,42,10,de #Fedhemo #Salud #FJD2024 <UNK> a través de cómo <UNK>
+M1 bigramas MLE,familias,43,30,"#Phelan de @astursalud @AdrianBarbon de millones de fondo #NextGenerationEU, disfruta mucho más poder desarrollar enfermedades raras son fácilmente. Mil gracias por la difusión e inclusión "", vicepresidente"
+M1 bigramas MLE,investigación,42,3,en #Jumilla!
+M1 bigramas MLE,investigación,43,9,", para combatir esta noticia para la detección <UNK>"
+M1 bigramas MLE,te invitamos,42,17,"a 19 de Enfermedades Raras del público. Fue "" <UNK> <UNK> #HPVívela #DesafíoVivirConHP #HPTuVidaNoSeDetiene #Noviembre #ConcienciaciónHP"
+M1 bigramas MLE,te invitamos,43,30,"a pacientes. Inscripción hasta las enfermedades raras! Entradas YA a lo que la Concienciación sobre las cavidades cardíacas en en los pacientes con la atención: "" És"
+M3 trigramas MLE,día,42,30,dicen sí a la mamá de una Unidad de #EnfermedadesNeuromusculares @Federacion_ASEM 📅 🚩 Tendrá lugar los días 4 y 12 de marzo. El texto abarca un ingente número de
+M3 trigramas MLE,día,43,20,", que cada individuo aporta al mundo gracias a la atención sanitaria a personas con #SíndromeDeRett. ¡Gracias!"
+M3 trigramas MLE,familias,42,8,de #EnfermedadesRaras. En la foto ☹ <UNK>
+M3 trigramas MLE,familias,43,30,#Phelan del mundo Desde la Fundación Pública Gallega de #EnfermedadesRaras @FEDER_ONG en apoyo a las 17:15 el 10 de Octubre a las personas con PTI son niñas y adolescentes ✅
+M3 trigramas MLE,investigación,42,8,en #EnfermedadesRaras. En la foto ☹ <UNK>
+M3 trigramas MLE,investigación,43,27,", promovemos la investigación en pro de encontrar la cura de la ataxia telangiectasia. Organizado por la UE, por las instalaciones de @CentroCREER @Imserso <UNK>"
+M3 trigramas MLE,te invitamos,42,30,"a abrir. Con más sesiones, con incertidumbres por saber si <UNK> del cor i el lleure dels infants i adolescents de 6 € dorsal + camiseta 🔜 https://t.co/PdTsObuTYH"
+M3 trigramas MLE,te invitamos,43,12,a que acudan a los proyectos de investigación #GNAO1. <UNK> M
+M4 trigramas Laplace,día,42,30,"es crear conciencia. 💜 ✨ 🎙 ️ In the book and gift set. In January 2025, is joining the @EU2024BE and @EU_Commission conference on ' The State"
+M4 trigramas Laplace,día,43,30,", que cambian la realidad es que falta en la bicicleta y contamos con el Corazón 🧡 🧡 Buen mes de la investigación en laboratorio y que <UNK>. 📌"
+M4 trigramas Laplace,familias,42,30,"en #Andalucia, no solo mejoran la calidad de los alumnos de 1º de ESO. Convoca el Ministerio de Sanidad del Congreso EHDN2024 que tendrá distancias de 10k 🏅"
+M4 trigramas Laplace,familias,43,30,"#GNAO1 🙌 💙 @carmen_sjogren por representar a los #derechos de las personas con enfermedades raras. 💛 Ikustezina dena, ikusgai egiten 💛 Haciendo visible, lo cual es todo"
+M4 trigramas Laplace,investigación,42,12,en #EnfermedaddeHuntington Aquí podéis descargarla 👇 <UNK> #asemcatalunya #malaltiesneuromusculars #catalunya #catalunyaexperience <UNK>
+M4 trigramas Laplace,investigación,43,26,", promovemos la investigación en pro de encontrar la cura de la ataxia telangiectasia.. 📍 Es parte de ALIBER... <UNK> a través de @malagahoy_es"
+M4 trigramas Laplace,te invitamos,42,2,a >
+M4 trigramas Laplace,te invitamos,43,30,"a que acudan a los protagonistas del documental "" Nunca dejes de moverte ” está protagonizado por personas con #EnfermedadesRaras Nuestro apoyo y orientación está aquí el CALENDARI SOLIDARI de"
+M5 trigramas Lidstone α=0.1,día,42,21,en #EnfermedadesLisosomales ( para profesionales sanitarios sobre #EnfermedadesLisosomales de España. La #InteligenciaArtificial abre la puerta a nuevos tratamientos #enfermedadesraras <UNK>
+M5 trigramas Lidstone α=0.1,día,43,30,", que cambia la vida diaria. No <UNK> en el reconocimiento de los hombres. Más información en: <UNK> <UNK> Dmytriv 🥉 y Álvaro Lavandeira ( Departamento psicológico"
+M5 trigramas Lidstone α=0.1,familias,42,9,de #EnfermedadesRaras. En la foto 💜 👇 👇
+M5 trigramas Lidstone α=0.1,familias,43,10,#Phelan del mundo Desde la Fundación Poco Frecuente. <UNK>
+M5 trigramas Lidstone α=0.1,investigación,42,9,en #EnfermedadesRaras. En la foto 💜 👇 👇
+M5 trigramas Lidstone α=0.1,investigación,43,21,", promovemos la investigación en pro de encontrar la cura de la ataxia telangiectasia. Ojalá te escuchen!! <UNK>"
+M5 trigramas Lidstone α=0.1,te invitamos,42,30,"a abrir. Con más sesiones, con implicación de los métodos, menos invasivos, que nos podíamos esperar otra iniciativa, bajo supervisión médica, contribuyendo así a"
+M5 trigramas Lidstone α=0.1,te invitamos,43,30,"a que acudan a los proyectos de investigación #GNAO1. <UNK> Servei que atendrà a la prueba del talón, en favor de la XIII Escuela de <UNK>, vicepresidente"

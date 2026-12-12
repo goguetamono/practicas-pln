@@ -1,0 +1,36 @@
+﻿modelo,tipo,secuencia,probabilidad
+M1 bigramas MLE,conocida,la → investigación,0.03864566
+M1 bigramas MLE,conocida,calidad → vida,0.00171821
+M1 bigramas MLE,conocida,síndrome → dravet,0.02151899
+M1 bigramas MLE,conocida,diagnóstico → precoz,0.09350394
+M1 bigramas MLE,conocida,hipertensión → pulmonar,0.69387755
+M1 bigramas MLE,no_observada,"""⁣⁣ → #cardiopatiescongènites",0.0
+M1 bigramas MLE,no_observada,#100.000vecesGRACIAS → ✨,0.0
+M1 bigramas MLE,no_observada,#100.000vecesGRACIAS → 🙏,0.0
+M1 bigramas MLE,no_observada,#100añosPTTa → cuenta,0.0
+M1 bigramas MLE,no_observada,#10años → #EnfermedadesRaras,0.0
+M2 bigramas Laplace,conocida,la → investigación,0.01690055
+M2 bigramas Laplace,conocida,calidad → vida,5.888e-05
+M2 bigramas Laplace,conocida,síndrome → dravet,0.00052669
+M2 bigramas Laplace,conocida,diagnóstico → precoz,0.00279054
+M2 bigramas Laplace,conocida,hipertensión → pulmonar,0.00206069
+M2 bigramas Laplace,no_observada,"""⁣⁣ → #cardiopatiescongènites",2.995e-05
+M2 bigramas Laplace,no_observada,#100.000vecesGRACIAS → ✨,2.995e-05
+M2 bigramas Laplace,no_observada,#100.000vecesGRACIAS → 🙏,2.995e-05
+M2 bigramas Laplace,no_observada,#100añosPTTa → cuenta,2.994e-05
+M2 bigramas Laplace,no_observada,#10años → #EnfermedadesRaras,2.995e-05
+M3 trigramas MLE,conocida,calidad de → vida,0.96544715
+M3 trigramas MLE,conocida,síndrome de → dravet,0.06216696
+M3 trigramas MLE,no_observada,! #ASEMCatalunya → #Inclusió,0.0
+M3 trigramas MLE,no_observada,! #AsociaciónSíndrome22q11 → #HazVisible22q,0.0
+M3 trigramas MLE,no_observada,! #DiaDeLosEnamorados → #FundacionSindromeDeDravet,0.0
+M4 trigramas Laplace,conocida,calidad de → vida,0.01405042
+M4 trigramas Laplace,conocida,síndrome de → dravet,0.00106041
+M4 trigramas Laplace,no_observada,! #ASEMCatalunya → #Inclusió,2.995e-05
+M4 trigramas Laplace,no_observada,! #AsociaciónSíndrome22q11 → #HazVisible22q,2.995e-05
+M4 trigramas Laplace,no_observada,! #DiaDeLosEnamorados → #FundacionSindromeDeDravet,2.995e-05
+M5 trigramas Lidstone α=0.1,conocida,calidad de → vida,0.12402757
+M5 trigramas Lidstone α=0.1,conocida,síndrome de → dravet,0.00899631
+M5 trigramas Lidstone α=0.1,no_observada,! #ASEMCatalunya → #Inclusió,2.995e-05
+M5 trigramas Lidstone α=0.1,no_observada,! #AsociaciónSíndrome22q11 → #HazVisible22q,2.995e-05
+M5 trigramas Lidstone α=0.1,no_observada,! #DiaDeLosEnamorados → #FundacionSindromeDeDravet,2.995e-05
