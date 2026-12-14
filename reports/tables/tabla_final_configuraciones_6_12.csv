@@ -1,0 +1,5 @@
+﻿sistema,n_terminos,densidad,memoria_mb,tiempo_s,precision_5,precision_10,mrr,elegido
+caracteres_3_5,153065,0.002397,147.6,4.8,0.7167,0.75,0.875,False
+palabras_1,24775,0.0006,6.1,0.5,0.6167,0.6333,0.8426,False
+lemas_1_2,91693,0.000284,10.6,0.9,0.75,0.725,0.7708,True
+palabras_1_2,90187,0.000275,10.1,0.8,0.7167,0.6917,0.75,False

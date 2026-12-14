@@ -1,0 +1,13 @@
+﻿consulta_id,consulta,tipo,definicion_relevancia
+1,enfermedades raras,tema,Publicaciones que mencionen el concepto de enfermedades raras o alguna enfermedad rara concreta.
+2,síndrome de dravet,tema,Publicaciones que mencionen el síndrome de Dravet (no solo 'Dravet' como hashtag genérico).
+3,día mundial enfermedades raras,campaña,Publicaciones sobre el Día Mundial de las Enfermedades Raras (29F) o campañas de ese día.
+4,carrera solidaria,campaña,Publicaciones sobre carreras solidarias (eventos deportivos con fin solidario).
+5,participa,acción,"Publicaciones que inviten explícitamente a participar en algo (evento, encuesta, campaña)."
+6,comparte,acción,Publicaciones que inviten explícitamente a compartir o difundir.
+7,apoyo a familias,apoyo,"Publicaciones sobre apoyo (psicológico, social, económico) a familias de afectados."
+8,atención psicológica,apoyo,Publicaciones sobre atención psicológica a pacientes o familias.
+9,investigación enfermedades raras,investigación,Publicaciones sobre investigación científica en enfermedades raras.
+10,diagnóstico precoz,diagnóstico,Publicaciones sobre diagnóstico temprano o precoz de enfermedades raras.
+11,jornada,eventos,"Publicaciones sobre jornadas, congresos o eventos científicos."
+12,calidad de vida de los pacientes,difícil,"Publicaciones que hablen de mejorar la calidad de vida de pacientes, aunque no usen exactamente 'calidad de vida'."

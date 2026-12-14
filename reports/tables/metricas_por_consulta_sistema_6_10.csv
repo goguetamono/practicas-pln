@@ -1,0 +1,49 @@
+﻿consulta_id,consulta,sistema,n_relevantes,n_recuperados,precision_5,precision_10,reciprocal_rank
+1,enfermedades raras,palabras_1,43,20,1.0,1.0,1.0
+1,enfermedades raras,palabras_1_2,43,20,1.0,1.0,1.0
+1,enfermedades raras,lemas_1_2,43,20,1.0,0.9,1.0
+1,enfermedades raras,caracteres_3_5,43,20,0.8,0.8,1.0
+2,síndrome de dravet,palabras_1,35,20,1.0,1.0,1.0
+2,síndrome de dravet,palabras_1_2,35,20,1.0,1.0,1.0
+2,síndrome de dravet,lemas_1_2,35,20,1.0,1.0,1.0
+2,síndrome de dravet,caracteres_3_5,35,20,1.0,1.0,1.0
+3,día mundial enfermedades raras,palabras_1,24,20,0.2,0.3,1.0
+3,día mundial enfermedades raras,palabras_1_2,24,20,0.2,0.2,0.5
+3,día mundial enfermedades raras,lemas_1_2,24,20,0.6,0.6,0.5
+3,día mundial enfermedades raras,caracteres_3_5,24,20,1.0,1.0,1.0
+4,carrera solidaria,palabras_1,39,20,1.0,1.0,1.0
+4,carrera solidaria,palabras_1_2,39,20,1.0,1.0,1.0
+4,carrera solidaria,lemas_1_2,39,20,1.0,1.0,1.0
+4,carrera solidaria,caracteres_3_5,39,20,1.0,1.0,1.0
+5,participa,palabras_1,28,20,0.6,0.7,1.0
+5,participa,palabras_1_2,28,20,0.6,0.6,1.0
+5,participa,lemas_1_2,28,20,1.0,0.9,1.0
+5,participa,caracteres_3_5,28,20,0.2,0.3,1.0
+6,comparte,palabras_1,3,20,0.2,0.1,1.0
+6,comparte,palabras_1_2,3,20,0.0,0.0,0.0
+6,comparte,lemas_1_2,3,20,0.2,0.1,0.5
+6,comparte,caracteres_3_5,3,20,0.0,0.0,0.0
+7,apoyo a familias,palabras_1,12,20,0.0,0.0,0.0
+7,apoyo a familias,palabras_1_2,12,20,0.0,0.0,0.0
+7,apoyo a familias,lemas_1_2,12,20,0.0,0.0,0.0
+7,apoyo a familias,caracteres_3_5,12,20,0.4,0.5,1.0
+8,atención psicológica,palabras_1,51,20,0.8,0.8,1.0
+8,atención psicológica,palabras_1_2,51,20,1.0,1.0,1.0
+8,atención psicológica,lemas_1_2,51,20,1.0,1.0,1.0
+8,atención psicológica,caracteres_3_5,51,20,1.0,1.0,1.0
+9,investigación enfermedades raras,palabras_1,42,20,0.0,0.2,0.1111
+9,investigación enfermedades raras,palabras_1_2,42,20,1.0,1.0,1.0
+9,investigación enfermedades raras,lemas_1_2,42,20,0.8,0.8,1.0
+9,investigación enfermedades raras,caracteres_3_5,42,20,0.8,0.9,0.5
+10,diagnóstico precoz,palabras_1,31,20,1.0,1.0,1.0
+10,diagnóstico precoz,palabras_1_2,31,20,1.0,1.0,1.0
+10,diagnóstico precoz,lemas_1_2,31,20,1.0,1.0,1.0
+10,diagnóstico precoz,caracteres_3_5,31,20,0.8,0.9,1.0
+11,jornada,palabras_1,22,20,0.6,0.5,1.0
+11,jornada,palabras_1_2,22,20,0.8,0.5,0.5
+11,jornada,lemas_1_2,22,20,0.4,0.4,0.25
+11,jornada,caracteres_3_5,22,20,0.6,0.6,1.0
+12,calidad de vida de los pacientes,palabras_1,42,20,1.0,1.0,1.0
+12,calidad de vida de los pacientes,palabras_1_2,42,20,1.0,1.0,1.0
+12,calidad de vida de los pacientes,lemas_1_2,42,20,1.0,1.0,1.0
+12,calidad de vida de los pacientes,caracteres_3_5,42,20,1.0,1.0,1.0

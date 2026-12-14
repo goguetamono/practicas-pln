@@ -1,0 +1,5 @@
+﻿sistema,n_docs,n_terminos,nnz,densidad,memoria_sparse_mb,tiempo_s
+palabras_1,35111,24775,522359,0.0006,6.1,0.5
+palabras_1_2,35111,90187,870056,0.000275,10.1,0.8
+lemas_1_2,35111,91693,915517,0.000284,10.6,0.9
+caracteres_3_5,35111,153065,12884315,0.002397,147.6,4.8

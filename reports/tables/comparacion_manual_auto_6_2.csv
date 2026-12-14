@@ -1,0 +1,8 @@
+﻿metrica,valor
+vocabulario_coincide,True
+matriz_coincide,True
+n_documentos,5
+n_terminos,18
+nnz,26
+densidad,0.2889
+tipo_matriz,<class 'scipy.sparse._csr.csr_matrix'>

@@ -1,0 +1,6 @@
+﻿configuracion,tfidf_investigacion_doc1,tfidf_familias_doc2,norma_doc1
+"default (smooth_idf=True, sublinear_tf=False, norm='l2')",0.2869,0.3458,1.0
+sublinear_tf=True,0.2869,0.3458,1.0
+smooth_idf=False,0.2507,0.3134,1.0
+norm=None (sin normalizar),1.4055,1.4055,4.8986
+"sublinear_tf=True, norm=None",1.4055,1.4055,4.8986
