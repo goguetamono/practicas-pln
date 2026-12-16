@@ -1,0 +1,5 @@
+﻿particion,n_publicaciones,pct_publicaciones,n_asociaciones,pct_asociaciones,n_cta,n_no_cta,pct_cta,ratio_desbalance
+train,176,70.4,60,62.5,61,115,34.7,1.89
+val,32,12.8,16,16.7,13,19,40.6,1.46
+test,42,16.8,20,20.8,18,24,42.9,1.33
+total,250,100.0,96,100.0,92,158,36.8,1.72

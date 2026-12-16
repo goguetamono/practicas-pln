@@ -1,0 +1,4 @@
+﻿categoria,mejora_propuesta,tipo_mejora
+accion_implicita,"Añadir patrones de perífrasis de invitación (""podéis + inf."", ""invitamos a + inf."", ""necesitamos vuestra ayuda"", ""conoce y difunde"", ""compártelo"") como bigramas o características léxicas.",representacion (o datos: más ejemplos de CTA con perífrasis)
+verbo_ambiguo,"Añadir ejemplos negativos de agradecimientos, noticias y felicitaciones con verbos de acción (""gracias por donar"", ""sanidad financió"", ""siempre ha colaborado"").",datos (o definicion: aclarar que verbos en pasado/agradecimiento no son CTA)
+texto_demasiado_corto,"Filtrar o marcar textos con <5 tokens como ""no CTA por defecto"" (sin contexto suficiente para una CTA).",preprocesamiento

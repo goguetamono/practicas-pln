@@ -1,0 +1,2 @@
+﻿modelo,tfidf__ngram_range,tfidf__min_df,clf__alpha,f1_macro_cv,tiempo_busqueda_s
+naive_bayes,"(1, 1)",2,0.01,0.599,3.3

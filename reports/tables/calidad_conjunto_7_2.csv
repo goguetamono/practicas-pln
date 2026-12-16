@@ -1,0 +1,14 @@
+﻿metric,value
+n_anotaciones_originales,250.0
+n_filas_validas,250.0
+n_filas_excluidas_sin_texto,0.0
+n_filas_excluidas_sin_etiqueta,0.0
+n_ids_duplicados,0.0
+n_ids_con_etiquetas_distintas,0.0
+n_textos_duplicados,4.0
+n_textos_con_etiquetas_distintas,0.0
+clase_0_n,158.0
+clase_0_pct,63.2
+clase_1_n,92.0
+clase_1_pct,36.8
+ratio_desbalance_0_1,1.72

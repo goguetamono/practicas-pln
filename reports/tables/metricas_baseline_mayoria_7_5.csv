@@ -1,0 +1,2 @@
+﻿modelo,conjunto,accuracy,precision_0,recall_0,f1_0,precision_1,recall_1,f1_1,macro_f1
+baseline_clase_mayoria,val,0.5938,0.5938,1.0,0.7451,0.0,0.0,0.0,0.3725

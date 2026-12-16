@@ -1,0 +1,5 @@
+﻿categoria,frecuencia,porcentaje
+accion_implicita,4,40.0
+verbo_ambiguo,4,40.0
+texto_demasiado_corto,1,10.0
+hashtag,1,10.0

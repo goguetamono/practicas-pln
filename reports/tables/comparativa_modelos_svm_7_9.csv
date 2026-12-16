@@ -1,0 +1,6 @@
+﻿modelo,accuracy,macro_f1,recall_1,precision_1
+baseline_clase_mayoria,0.5938,0.3725,0.0,0.0
+regla_linguistica_v2,0.8438,0.8303,0.6923,0.9
+naive_bayes,0.6875,0.6537,0.4615,0.6667
+logistic_regression,0.625,0.6,0.4615,0.5455
+svm_lineal (C=0.1),0.625,0.6,0.4615,0.5455

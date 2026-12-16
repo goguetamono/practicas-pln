@@ -1,0 +1,3 @@
+﻿modelo,macro_f1,precision_1,recall_1,f1_1
+original,0.9672,1.0,0.9231,0.96
+"sin atajos (['esperamos', 'url'])",0.9352,0.9231,0.9231,0.9231

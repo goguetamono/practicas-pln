@@ -1,0 +1,2 @@
+﻿modelo,conjunto,accuracy,precision_0,recall_0,f1_0,precision_1,recall_1,f1_1,macro_f1,tiempo_fit_s,tiempo_pred_s
+naive_bayes,val,0.6875,0.6957,0.8421,0.7619,0.6667,0.4615,0.5455,0.6537,0.01,0.001

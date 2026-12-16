@@ -1,0 +1,51 @@
+﻿columna,categoria,justificacion
+texto_clasico,permitida,Texto de entrada. Disponible en producción. No contiene la etiqueta.
+texto_lemas,permitida,Versión lematizada del texto. Disponible en producción. Alternativa a texto_clasico.
+texto_normalizado,permitida,Texto normalizado. Disponible en producción.
+texto_original,permitida,Texto original. Disponible en producción.
+tokens_contexto,permitida,Lista de tokens. Disponible en producción.
+tokens_contenido,permitida,Lista de lemas filtrados. Disponible en producción.
+id_publicacion,contextual,"Identificador. Útil para agrupar, no como feature."
+id_asociacion,contextual,"Identificador de asociación. Útil para el split por grupos, no como feature (sería un atajo: el modelo aprendería el estilo de cada asociación)."
+fecha,contextual,"Disponible en producción, pero captura campañas específicas y estacionalidad. No se usa en el primer experimento para evitar atajos estacionales."
+anio_mes,contextual,Derivada de fecha. Mismo problema: estacionalidad.
+n_tokens,contextual,"Longitud del texto. Disponible en producción, pero hay atajo: CTA más largas. No se usa en el primer experimento."
+n_chars,contextual,Longitud del texto. Mismo problema: atajo por longitud.
+llamada_accion,prohibida,La etiqueta. Nunca se usa como feature.
+cta_pred,prohibida,Predicción de la regla v2. Codifica la respuesta. Sería circular.
+cta_evidencia,prohibida,Evidencia de la regla v2. Codifica la respuesta. Sería circular.
+lemas_verbales,prohibida,Derivada de la regla v2. Codifica la respuesta.
+entidades_texto,prohibida,Derivada del análisis lingüístico. No es texto de entrada; podría introducir sesgos.
+noun_chunks,prohibida,Derivada del análisis lingüístico. No es texto de entrada.
+n_nouns,prohibida,Característica lingüística derivada. No es texto de entrada.
+n_verbs,prohibida,Característica lingüística derivada. No es texto de entrada.
+n_adjs,prohibida,Característica lingüística derivada. No es texto de entrada.
+n_prons,prohibida,Característica lingüística derivada. No es texto de entrada.
+n_ents,prohibida,Característica lingüística derivada. No es texto de entrada.
+retweets,prohibida,Resultado posterior a la publicación. No disponible en el momento de predecir.
+replyCount,prohibida,Resultado posterior. No disponible en el momento de predecir.
+likes,prohibida,Resultado posterior. No disponible en el momento de predecir.
+quoteCount,prohibida,Resultado posterior. No disponible en el momento de predecir.
+viewCount,prohibida,Resultado posterior. No disponible en el momento de predecir.
+bookmarkCount,prohibida,Resultado posterior. No disponible en el momento de predecir.
+isReply,prohibida,"Metadato de la publicación. Podría estar disponible, pero no es texto."
+has_link,prohibida,Metadato de la publicación. No es texto.
+has_photo,prohibida,Metadato de la publicación. No es texto.
+has_video,prohibida,Metadato de la publicación. No es texto.
+url_count,prohibida,Metadato de la publicación. No es texto.
+media_count,prohibida,Metadato de la publicación. No es texto.
+expanded_urls,prohibida,URLs expandidas. No es texto de entrada (aunque podría serlo).
+photo_urls,prohibida,URLs de fotos. No es texto.
+video_urls,prohibida,URLs de vídeos. No es texto.
+media_urls,prohibida,URLs de media. No es texto.
+quoted_tweet_json,prohibida,JSON del tuit citado. No es texto de entrada.
+retweeted_tweet_json,prohibida,JSON del tuit retuiteado. No es texto de entrada.
+authorId,prohibida,Identificador del autor. No es texto.
+authorUsername,prohibida,Nombre de usuario del autor. No es texto.
+authorName,prohibida,Nombre del autor. No es texto.
+inReplyToId,prohibida,ID del tuit al que responde. No es texto.
+inReplyToUserId,prohibida,ID del usuario al que responde. No es texto.
+inReplyToUsername,prohibida,Nombre del usuario al que responde. No es texto.
+conversationId,prohibida,ID de la conversación. No es texto.
+url,prohibida,URL del tuit. No es texto.
+texto,permitida,Texto original (alias de texto_original). Disponible en producción.
